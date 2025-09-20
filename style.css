@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    font-family: 'nunito';
+}
+
+:root {
+    --background: #ffffff;
+    --primary-b-text: #002c00;
+    --primary-text: #047200;
+    --secondary-text: #3d3d3d;
+    --primary-b-font: 800%;
+    --primary-font: 400%;
+    --secondary-font: 140%;
+}
+
+:root.hc_root {
+    --background: #000000;
+    --primary-b-text: #000000;
+    --primary-text: #ffffff;
+    --secondary-text: #ffffff;
+}
+
+body {
+    background: var(--background);
+}
+
+body>article {
+    padding: 50px;
+}
+
+.sec1 {
+    width: 100%;
+    min-height: 600px;
+    border-radius: 40px;
+    background: url('./images/banner.png') no-repeat;
+    background-size: cover;
+    background-position: center center;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.sec1 h1 {
+    color: var(--primary-b-text);
+    margin-left: 50px;
+    margin-top: 150px;
+    font-size: var(--primary-b-font);
+    text-transform: uppercase;
+    line-height: 100%;
+}
+
+.sec1 h1::after {
+    content: '';
+    display: block;
+    height: 5px;
+    border-radius: 100px;
+    width: 90%;
+    position: relative;
+    left: 0;
+    background: var(--primary-b-text);
+}
+
+.sec2 {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-top: 150px;
+}
+
+.sec2 img {
+    width: 100%;
+    max-width: 600px;
+    border-radius: 30px;
+}
+
+.sec2 div {
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+}
+
+.sec2 h1 {
+    color: var(--primary-text);
+    font-size: var(--primary-font);
+    width: 100%;
+    margin-bottom: 40px;
+}
+
+.sec2 p {
+    color: var(--secondary-text);
+    font-size: var(--secondary-font);
+    font-weight: 600;
+    width: 100%;
+    margin-bottom: 40px;
+}
+
+.sec3 {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-top: 150px;
+}
+
+.sec3 div {
+    width: 100%;
+    max-width: 1000px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    align-items: center;
+    text-align: center;
+}
+
+.sec3 h1 {
+    color: var(--primary-text);
+    font-size: var(--primary-font);
+    width: 100%;
+}
+
+.sec3 p {
+    color: var(--secondary-text);
+    font-size: var(--secondary-font);
+    font-weight: 600;
+    width: 100%;
+    margin-bottom: 40px;
+}
+
+.acess_header {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: rgba(0, 0, 0, 0.3);
+    padding: 5px 10px;
+    border-radius: 10px;
+    backdrop-filter: blur(5px);
+    display: flex;
+    flex-wrap: wrap;
+    align-content: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.acess_header button {
+    background: #ffffff;
+    border: solid 1px #ffffff;
+    border-radius: 10px;
+    font-size: 15px;
+    display: flex;
+    flex-wrap: nowrap;
+    align-content: center;
+    justify-content: center;
+    padding: 3px;
+    cursor: pointer;
+}
+
+@media (max-width: 700px) {
+    :root {
+    --primary-b-font: 300%;
+    --primary-font: 200%;
+    --secondary-font: 100%;
+}
+}
